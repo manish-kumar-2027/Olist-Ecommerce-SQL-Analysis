@@ -83,21 +83,21 @@ This project is divided into 10 analysis modules.
 
 ```text
 Olist_Ecommerce_SQL_Analysis/
-¦
+Â¦
 +-- SQL_Queries/
-¦   +-- 01_Customer_Analysis.sql
-¦   +-- 02_Data_Quality_Analysis.sql
-¦   +-- 03_Orders_Analysis.sql
-¦   +-- 04_Product_Analysis.sql
-¦   +-- 05_Payment_Analysis.sql
-¦   +-- 06_Customer_Retention.sql
-¦   +-- 07_Delivery_Logistics.sql
-¦   +-- 08_Seller_Performance.sql
-¦   +-- 09_Review_Rating.sql
-¦   +-- 10_Business_KPI.sql
-¦
+Â¦   +-- 01_Customer_Analysis.sql
+Â¦   +-- 02_Data_Quality_Analysis.sql
+Â¦   +-- 03_Orders_Analysis.sql
+Â¦   +-- 04_Product_Analysis.sql
+Â¦   +-- 05_Payment_Analysis.sql
+Â¦   +-- 06_Customer_Retention.sql
+Â¦   +-- 07_Delivery_Logistics.sql
+Â¦   +-- 08_Seller_Performance.sql
+Â¦   +-- 09_Review_Rating.sql
+Â¦   +-- 10_Business_KPI.sql
+Â¦
 +-- Dataset/
-¦
+Â¦
 +-- README.md
 ```
 
